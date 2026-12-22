@@ -1,0 +1,13 @@
+{
+  "name": "RDAS Sim",
+  "version": "1.3",
+  "author": "RDAS",
+  "description": "This is our free digital recreation of the STAGE 1 Racetrack Kit. Have a racecar with an ADAS network? The real kit taps into hidden radar data and puts a digital co-pilot on your dash. Get access to modes like Distance, Rocket, and Battery: Distance Mode shows the simulated distance to the car in front of you, Rocket Mode shows your simulated closing speed, and Battery Mode shows simulated battery voltage. Must have the companion RDAS Sim Settings app (included in the download) to work. Learn more at RDAS.TECH. RDAS Sim is in BETA — please let us know about any issues. All values simulated; drive attentively.",
+  "tags": [
+    "radar",
+    "display",
+    "hud",
+    "rdas"
+  ],
+  "url": "https://rdas.tech"
+}

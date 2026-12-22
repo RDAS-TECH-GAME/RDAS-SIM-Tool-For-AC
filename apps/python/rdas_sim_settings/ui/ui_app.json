@@ -1,0 +1,12 @@
+{
+  "name": "RDAS Sim Settings",
+  "version": "1.3",
+  "author": "RDAS",
+  "description": "Companion settings panel for RDAS Sim: switch modes (Distance / Rocket / Battery), size and brightness. Changes apply live. BETA — please let us know about any issues.",
+  "tags": [
+    "radar",
+    "settings",
+    "rdas"
+  ],
+  "url": "https://rdas.tech"
+}
